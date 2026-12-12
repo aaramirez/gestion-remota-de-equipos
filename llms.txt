@@ -1,0 +1,45 @@
+# Gestión remota de equipos (ACS)
+
+> Cómo un operador configura, actualiza y diagnostica a distancia los equipos que tiene en casa de sus clientes: TR-069 y TR-369 a fondo, el modelo de datos TR-181, el aprovisionamiento sin visita, los cambios masivos, el firmware, los diagnósticos, la seguridad y la escala de un ACS.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/gestion-remota-de-equipos/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/gestion-remota-de-equipos/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/gestion-remota-de-equipos/temario.md)
+
+## Parte 1 · El mapa
+
+- [01. Qué es la gestión remota](https://aaramirez.github.io/gestion-remota-de-equipos/01-que-es-la-gestion-remota.md)
+- [02. Quién configura qué](https://aaramirez.github.io/gestion-remota-de-equipos/02-quien-configura-que.md)
+
+## Parte 2 · Cómo conversan el equipo y el ACS
+
+- [03. La sesión TR-069](https://aaramirez.github.io/gestion-remota-de-equipos/03-la-sesion-tr-069.md)
+- [04. Las órdenes del ACS](https://aaramirez.github.io/gestion-remota-de-equipos/04-las-ordenes-del-acs.md)
+
+## Parte 3 · El modelo de datos
+
+- [05. El árbol TR-181](https://aaramirez.github.io/gestion-remota-de-equipos/05-el-arbol-tr-181.md)
+- [06. Varias marcas, un modelo](https://aaramirez.github.io/gestion-remota-de-equipos/06-varias-marcas-un-modelo.md)
+
+## Parte 4 · El trabajo de todos los días
+
+- [07. Aprovisionamiento sin tocar](https://aaramirez.github.io/gestion-remota-de-equipos/07-aprovisionamiento-sin-tocar.md)
+- [08. Ciclo de vida del equipo](https://aaramirez.github.io/gestion-remota-de-equipos/08-ciclo-de-vida-del-equipo.md)
+- [09. Diagnósticos remotos](https://aaramirez.github.io/gestion-remota-de-equipos/09-diagnosticos-remotos.md)
+- [10. El Wi-Fi gestionado](https://aaramirez.github.io/gestion-remota-de-equipos/10-wifi-gestionado.md)
+- [11. Los datos del equipo](https://aaramirez.github.io/gestion-remota-de-equipos/11-datos-del-equipo.md)
+
+## Parte 5 · Cambiar miles de equipos
+
+- [12. Cambios masivos](https://aaramirez.github.io/gestion-remota-de-equipos/12-cambios-masivos.md)
+- [13. Actualizar firmware](https://aaramirez.github.io/gestion-remota-de-equipos/13-firmware.md)
+
+## Parte 6 · Seguro, a escala y lo que viene
+
+- [14. Seguridad](https://aaramirez.github.io/gestion-remota-de-equipos/14-seguridad-del-acs.md)
+- [15. Arquitectura y escala](https://aaramirez.github.io/gestion-remota-de-equipos/15-arquitectura-y-escala.md)
+- [16. TR-369 (USP)](https://aaramirez.github.io/gestion-remota-de-equipos/16-tr-369-usp.md)
